@@ -1,5 +1,5 @@
 ## Navigation Mode
-|Mode|Status|Compatible [Localization Mode](localizationmode)|
+|Mode|Status|Compatible [Localization Mode](Localization-Mode)|
 |---|---|---|
 |1D|Available|1D, 1D-PDR, 2D|
 |2D|Planned|2D|
