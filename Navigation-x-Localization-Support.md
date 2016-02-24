@@ -1,11 +1,21 @@
-|ID|Sampling|Localize|Navigation|Status|
+## Combinations
+|Priority|Sampling|Localize|Navigation|Status|
 |---|---|---|---|---|
-|1|1D Sampling|1D Localize|1D Navigation|Stable, will be deprecated|
-|2|1D Sampling|1D-PDR Localize|1D Navigation|Stable|
-|3|2D Sampling|2D Localize (1D projection)|1D Navigation|Testing|
-|4|1D Sampling(2D projection)|2D Localize (1D projection)|1D Navigation|Planned|
-|5|2D Sampling|2D Localize|2D Navigation|Planned|
+|1|1D|1D|1D|Stable, will be deprecated|
+|2|1D|1D-PDR|1D|Stable|
+|3|2D|2D (1D projection)|1D|Testing|
+|4|2D|2D|2D|Planned|
+|5|1D (2D projection)|2D (1D projection)|1D|Planned|
 
+### 1D sampling (2D projection)
+edge is placed on 2D map so 1D sampling data can be projected on 2D system.
+
+## Combination switch
 Current implementation supports one combination within map.  
-Switching between multiple combinations using **2D Localize engine** (3,4,5) is planned.  
+Switching between multiple combinations is planned.  
 
+|Priority|Combinations|Description|Implement focus|
+|---|---|---|---|
+|1|3+4|one 2D localize engine with 2D sampling for 1D/2D navigation switch|2D navigation|
+|2|2+4|1D-PDR/2D localize engines with 1D/2D sampling for 1D/2D navigation switch|1D-PDR/2D localize switch|
+|3|3+4+5|one 2D localize engine with 1D/2D sampling for 1D/2D navigation switch|1D sampling 2D projection|
