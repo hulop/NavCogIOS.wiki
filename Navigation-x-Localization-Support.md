@@ -8,4 +8,4 @@
 
 Current implementation supports one combination within map.  
 Switching between multiple combinations using **2D Localize engine** (3,4,5) is planned.  
-All edges are taken into account by a single instance of 2D Localize engine.
+
