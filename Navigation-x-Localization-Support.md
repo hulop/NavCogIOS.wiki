@@ -14,8 +14,8 @@ edge is placed on 2D map so 1D sampling data can be projected on 2D system.
 Current implementation supports one combination within map.  
 Switching between multiple combinations is planned.  
 
-|Priority|Combinations|Description|Implement focus|
+|Priority|Combinations|Description|Dependency|
 |---|---|---|---|
 |1|3+4|one 2D localize engine with 2D sampling for 1D/2D navigation switch|2D navigation|
-|2|2+4|1D-PDR/2D localize engines with 1D/2D sampling for 1D/2D navigation switch|1D-PDR/2D localize switch|
-|3|3+4+5|one 2D localize engine with 1D/2D sampling for 1D/2D navigation switch|1D sampling 2D projection|
+|2|2+4|1D-PDR/2D localize engines with 1D/2D sampling for 1D/2D navigation switch|2D navigation<br>1D-PDR/2D localize switch|
+|3|3+4+5|one 2D localize engine with 1D/2D sampling for 1D/2D navigation switch|2D navigation<br>1D sampling 2D projection|
