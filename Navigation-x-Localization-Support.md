@@ -16,6 +16,6 @@ Switching between multiple combinations is planned.
 
 |Priority|Combinations|Description|Dependency|
 |---|---|---|---|
-|1|3+4|one 2D localize engine with 2D sampling for 1D/2D navigation switch|2D navigation|
-|2|2+4|1D-PDR/2D localize engines with 1D/2D sampling for 1D/2D navigation switch|2D navigation<br>1D-PDR/2D localize switch|
-|3|3+4+5|one 2D localize engine with 1D/2D sampling for 1D/2D navigation switch|2D navigation<br>1D sampling 2D projection|
+|1|3+4|no localize switch (2D localize)<br>one sampling type (2D sampling)<br>navigation switch (1D/2D navigation)|1D/2D navigation switch|
+|2|2+4|localize switch (1D-PDR localize-1D sampling, 2D localize-2D sampling)<br>navigation switch (1D/2D navigation)|1D/2D navigation switch<br>1D-PDR/2D localize switch|
+|3|3+4+5|no localize switch (2D localize)<br>two sampling type (1D/2D sampling)<br>navigation switch (1D/2D navigation)|1D/2D navigation switch<br>1D sampling - 2D projection|
