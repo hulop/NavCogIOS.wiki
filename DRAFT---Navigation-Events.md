@@ -47,11 +47,12 @@ Navigation event mechanism provides basic navigation concepts (ex. remaining dis
 * heading
 
 ## Event registration
-* addEventListener:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
-* addEventListenerOnce:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
+```
+addEventListener:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
+addEventListenerOnce:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
+```
 * **params** is only for edgeLocation event
  * remaining, edge
- * location (lat lng)
 
 ## Sample Code
 ```
