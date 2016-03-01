@@ -32,6 +32,7 @@ Navigation event mechanism provides basic navigation concepts (ex. remaining dis
 * edge: the edge where user is going to be navigated
  * if multiple edges are combined, edge has an array combinedEdges containing all combined edges
 * next: next edge (to know next action)
+* turnAngle: turn angle
 * length: length of the edge in the system unit (feet / meter)
 * ratio: projected normalized position on the edge (0.0 - 1.0)
 * heading: user's heading
@@ -46,15 +47,22 @@ Navigation event mechanism provides basic navigation concepts (ex. remaining dis
 * heading
 
 ## Event registration
-### addEventListener(type, params, callback);
+* addEventListener:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
+* addEventListenerOnce:(NSString*)type options:(NSDictionary*) options callback:(void(^)(EdgeEvent*))handler;
 * **params** is only for edgeLocation event
- * position / ratio
-  * edge
+ * remaining, edge
  * location (lat lng)
 
-## Registration timing
-* At the beginning (navigationWillBegin
-* At the beginning of each edge (edgeBegin
+## Sample Code
+```
+[navi addEventListener:@"edgeBegin" options:nil callback:^(EdgeEvent* e) { 
+  tts.speak("\(e.length) meters and turn \(util.angleToString(e.turnAngle))")
+  [navi addEventListenerOnce:@"edgeLocation" options:{remaining: 5, edge:e.edge} callback:^(EdgeEvent *e){
+    [tts speak:@"approaching to turn \(util.angleToString(e.turnAngle))"];
+  }];
+}]
+
+```
 
 
 
