@@ -57,12 +57,13 @@ addEventListenerOnce:(NSString*)type options:(NSDictionary*) options callback:(v
 ## Sample Code
 ```
 [navi addEventListener:@"edgeBegin" options:nil callback:^(EdgeEvent* e) { 
-  tts.speak("\(e.length) meters and turn \(util.angleToString(e.turnAngle))")
+  NSString *turnStr = util.angleToString(e.turnAngle);
+  [tts speak:[NSString stringWithFormat:@"%.0f meters and turn %@", e.length, turnStr]]
+
   [navi addEventListenerOnce:@"edgeLocation" options:{remaining: 5, edge:e.edge} callback:^(EdgeEvent *e){
-    [tts speak:@"approaching to turn \(util.angleToString(e.turnAngle))"];
+    [tts speak:[NSString stringWithFormat:@"approaching to turn %@", turnStr]]
   }];
 }]
-
 ```
 
 
