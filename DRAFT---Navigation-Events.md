@@ -15,7 +15,7 @@ Navigation event mechanism provides basic navigation concepts (ex. remaining dis
 |edgeLocation*|EdgeEvent|occurred when user is reached to the registered location on the edge|
 |turnBegin|EdgeEvent|occurred when user is going to start turning|
 |turnEnd|EdgeEvent|occurred when the turn condition is satisfied|
-|locationChanged|LocationEvent|low level event to handle location, heading. Called whenever|
+|locationChanged|LocationEvent|low level event to handle location, heading. Called whenever location or heading is changed.|
 
 * *edgeLocation events are issued for registered locations.
 
